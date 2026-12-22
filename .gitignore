@@ -1,0 +1,8 @@
+# malez6/port-stream
+build/
+.env.local
+Thumbs.db
+.DS_Store
+.env.*.local
+*.tar.gz
+.env
