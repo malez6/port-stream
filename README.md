@@ -1,0 +1,1 @@
+Walks a directory glob and streams one NDJSON port record at a time, using constant memory.
